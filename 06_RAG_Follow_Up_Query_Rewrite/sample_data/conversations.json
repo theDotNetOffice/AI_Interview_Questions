@@ -1,0 +1,126 @@
+[
+  [
+    {
+      "user": "How many days of paternity leave do I get?",
+      "bot": "You get 15 working days of paid paternity leave.",
+      "page": "paternity-leave",
+      "kind": "new"
+    },
+    {
+      "user": "Can I split it?",
+      "bot": "Yes, you can take paternity leave in up to two parts.",
+      "page": "paternity-leave",
+      "kind": "follow-up"
+    },
+    {
+      "user": "And for adoption?",
+      "bot": "Adoption leave is 12 weeks for the main caregiver.",
+      "page": "adoption-leave",
+      "kind": "follow-up"
+    }
+  ],
+  [
+    {
+      "user": "When do I get a new laptop?",
+      "bot": "Laptops are refreshed every 3 years through the IT portal.",
+      "page": "laptop-refresh",
+      "kind": "new"
+    },
+    {
+      "user": "What if it breaks before that?",
+      "bot": "Report it in the IT portal and you get a loaner laptop the same day.",
+      "page": "laptop-damage",
+      "kind": "follow-up"
+    },
+    {
+      "user": "Can I also get a second monitor?",
+      "bot": "Yes, request monitors and accessories in the IT portal.",
+      "page": "monitors-accessories",
+      "kind": "new"
+    },
+    {
+      "user": "How do I add the office printer?",
+      "bot": "Add the office printer to your laptop from the IT portal.",
+      "page": "printers",
+      "kind": "new"
+    },
+    {
+      "user": "How do I connect to the office Wi-Fi?",
+      "bot": "Connect your laptop to the office Wi-Fi with your company login.",
+      "page": "wifi",
+      "kind": "new"
+    },
+    {
+      "user": "How many sick days do I have?",
+      "bot": "You get 12 paid sick days a year.",
+      "page": "sick-leave",
+      "kind": "new"
+    },
+    {
+      "user": "Do I need a certificate for that?",
+      "bot": "Only for sick leave longer than 2 days in a row.",
+      "page": "sick-leave",
+      "kind": "follow-up"
+    }
+  ],
+  [
+    {
+      "user": "What flight options do I have for international travel?",
+      "bot": "You can book economy class, or business class if the flight is longer than 8 hours.",
+      "page": "international-travel",
+      "kind": "new"
+    },
+    {
+      "user": "Who approves the second option?",
+      "bot": "Business class needs approval from your department head.",
+      "page": "business-class",
+      "kind": "follow-up"
+    }
+  ],
+  [
+    {
+      "user": "Can I get a salary advance?",
+      "bot": "Yes, a salary advance of up to one month's salary.",
+      "page": "salary-advance",
+      "kind": "new"
+    },
+    {
+      "user": "What about for a medical emergency?",
+      "bot": "Then the salary advance can be up to two months' salary.",
+      "page": "salary-advance",
+      "kind": "follow-up"
+    },
+    {
+      "user": "When is it taken from my payslip?",
+      "bot": "It is taken from your payslip over the next 6 months.",
+      "page": "salary-advance",
+      "kind": "follow-up"
+    },
+    {
+      "user": "Does health insurance cover my parents?",
+      "bot": "You can add your parents to health insurance for a yearly premium.",
+      "page": "health-insurance",
+      "kind": "new"
+    },
+    {
+      "user": "How much does that cost?",
+      "bot": "The premium is 12,000 rupees a year.",
+      "page": "health-insurance",
+      "kind": "follow-up"
+    }
+  ],
+  [
+    {
+      "user": "How many days of annual leave do I get?",
+      "bot": "You get 24 days of annual leave every year.",
+      "page": "annual-leave",
+      "kind": "new"
+    },
+    {
+      "user": "Can I carry them forward?",
+      "bot": "Up to 8 unused days of annual leave move to the next year.",
+      "page": "annual-leave",
+      "kind": "follow-up"
+    }
+  ]
+]

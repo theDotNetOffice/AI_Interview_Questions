@@ -1,0 +1,2 @@
+# This example uses only the Python standard library (Python 3.9 or newer).
+# Nothing to install. Open rag_followup_rewrite.py and press Run.

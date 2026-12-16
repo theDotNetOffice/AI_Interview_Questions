@@ -12,6 +12,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 3 | Why RAG Caches Serve Outdated Answers \| Cache Invalidation When Documents Change | [03_RAG_Cache_Invalidation](03_RAG_Cache_Invalidation) |
 | 4 | Why Your Embedding Bill Hits $20K a Month \| Re-Embed Only What Changed | [04_RAG_Re_Embed_Only_What_Changed](04_RAG_Re_Embed_Only_What_Changed) |
 | 5 | Why RAG Quality Drops After 3 Months With No Code Change \| Detecting and Fixing Drift | [05_RAG_Drift_Detection](05_RAG_Drift_Detection) |
+| 6 | Why RAG Chatbots Fail on Follow-Up Questions \| Query Rewriting With Chat History | [06_RAG_Follow_Up_Query_Rewrite](06_RAG_Follow_Up_Query_Rewrite) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 
