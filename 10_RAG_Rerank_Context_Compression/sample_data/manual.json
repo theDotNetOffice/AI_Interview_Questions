@@ -1,0 +1,355 @@
+{
+  "company": "Demo Networks",
+  "chunks": [
+    {
+      "id": "x100_reset",
+      "model": "X100",
+      "topic": "reset",
+      "page": 8,
+      "text": "Reset procedure for the X100 router. Press and hold the Reset button on the back of the router for 10 seconds, until the power light blinks amber. Release the button and wait 2 minutes. The router restarts with the factory settings."
+    },
+    {
+      "id": "x300_reset",
+      "model": "X300",
+      "topic": "reset",
+      "page": 48,
+      "text": "Reset procedure for the X300 router. Hold the Reset button on the side of the router for 5 seconds. The ring light turns white when the reset is done, after about 90 seconds."
+    },
+    {
+      "id": "x200_reset",
+      "model": "X200",
+      "topic": "reset",
+      "page": 28,
+      "text": "X200 factory restore. If you forgot the admin password, you can restore the X200 router to its factory settings. 1. Keep the X200 switched on. 2. With a paper clip, hold the recessed pin button under the device for 15 seconds. 3. Let go when all the lights flash blue. 4. Wait 3 minutes, then connect to the Wi-Fi network X200-SETUP and sign in with the password on the label."
+    },
+    {
+      "id": "x100_firmware",
+      "model": "X100",
+      "topic": "firmware",
+      "page": 9,
+      "text": "Firmware update on the X100. Download the firmware file from the support site, open the admin page at 192.168.1.1, go to System, then Firmware, choose the file and click Upload. It takes 4 minutes."
+    },
+    {
+      "id": "x200_firmware",
+      "model": "X200",
+      "topic": "firmware",
+      "page": 29,
+      "text": "Firmware update on the X200. Open the Demo Networks app, tap Device, then Updates, then Install. The X200 restarts twice. It takes about 6 minutes."
+    },
+    {
+      "id": "x300_firmware",
+      "model": "X300",
+      "topic": "firmware",
+      "page": 49,
+      "text": "Firmware update on the X300. The X300 updates itself every night at 3 AM. To update now, open the admin page at 192.168.50.1, go to Settings, then Update, and click Check now."
+    },
+    {
+      "id": "x100_lights",
+      "model": "X100",
+      "topic": "lights",
+      "page": 10,
+      "text": "Status lights on the X100: what each light means. Solid green: connected. Blinking green: sending data. Blinking amber: no internet connection, check the cable from your modem. Solid red: hardware fault, contact support."
+    },
+    {
+      "id": "x200_lights",
+      "model": "X200",
+      "topic": "lights",
+      "page": 30,
+      "text": "Status lights on the X200. Solid blue: connected. Pulsing blue: starting up. Solid amber: no internet. Flashing all blue: factory restore in progress."
+    },
+    {
+      "id": "x300_lights",
+      "model": "X300",
+      "topic": "lights",
+      "page": 50,
+      "text": "Ring light on the X300. White: connected. Spinning white: updating. Orange: no internet. Red: overheating, move the router somewhere cooler."
+    },
+    {
+      "id": "x100_guest",
+      "model": "X100",
+      "topic": "guest",
+      "page": 11,
+      "text": "Guest network on the X100. Open the admin page at 192.168.1.1, go to Wireless, then Guest, turn on Guest network, and set a name and a password. Guests can't see your other devices."
+    },
+    {
+      "id": "x200_guest",
+      "model": "X200",
+      "topic": "guest",
+      "page": 31,
+      "text": "Guest Wi-Fi on the X200. In the Demo Networks app, tap Wi-Fi, then Guest, then Create. Choose how long it lasts: 4 hours, 1 day or always. Share it with a QR code."
+    },
+    {
+      "id": "x300_guest",
+      "model": "X300",
+      "topic": "guest",
+      "page": 51,
+      "text": "Guest network on the X300. Go to Settings, then Networks, then Add guest network. You can limit guest speed to 20 Mbps."
+    },
+    {
+      "id": "x100_password",
+      "model": "X100",
+      "topic": "password",
+      "page": 12,
+      "text": "Change the admin password on the X100. Open 192.168.1.1, go to System, then Admin password, enter the old and the new password, and click Save. The default password is admin."
+    },
+    {
+      "id": "x200_password",
+      "model": "X200",
+      "topic": "password",
+      "page": 32,
+      "text": "Change the admin password on the X200. In the app, tap Settings, then Security, then Admin password. Use at least 12 characters."
+    },
+    {
+      "id": "x300_password",
+      "model": "X300",
+      "topic": "password",
+      "page": 52,
+      "text": "Change the admin password on the X300. Open 192.168.50.1, go to Settings, then Account, then Password, enter the new password twice and click Apply. You will be signed out."
+    },
+    {
+      "id": "x100_specs",
+      "model": "X100",
+      "topic": "specs",
+      "page": 13,
+      "text": "Specifications of the X100. Wi-Fi 5, maximum speed 1.2 Gbps, 4 Ethernet ports, covers up to 120 square meters."
+    },
+    {
+      "id": "x200_specs",
+      "model": "X200",
+      "topic": "specs",
+      "page": 33,
+      "text": "Specifications of the X200. Wi-Fi 6, maximum Wi-Fi speed 3.0 Gbps, 4 Ethernet ports, one 2.5 Gbps port, covers up to 180 square meters."
+    },
+    {
+      "id": "x300_specs",
+      "model": "X300",
+      "topic": "specs",
+      "page": 53,
+      "text": "Specifications of the X300. Wi-Fi 7, maximum speed 5.8 Gbps, 3 Ethernet ports, covers up to 250 square meters."
+    },
+    {
+      "id": "x100_parental",
+      "model": "X100",
+      "topic": "parental",
+      "page": 14,
+      "text": "Parental controls on the X100. Open 192.168.1.1, go to Security, then Parental controls, turn them on, pick a device and set the hours when it can use the internet."
+    },
+    {
+      "id": "x200_parental",
+      "model": "X200",
+      "topic": "parental",
+      "page": 34,
+      "text": "Parental controls on the X200. In the app, tap Family, add a profile for each child, and set a bedtime. Internet pauses at bedtime."
+    },
+    {
+      "id": "x300_parental",
+      "model": "X300",
+      "topic": "parental",
+      "page": 54,
+      "text": "Parental controls on the X300 are in Settings, then Family. You can block sites by category."
+    },
+    {
+      "id": "x100_ports",
+      "model": "X100",
+      "topic": "ports",
+      "page": 15,
+      "text": "Port forwarding on the X100. Open 192.168.1.1, go to Advanced, then Port forwarding, click Add, enter the device and the port numbers, and click Save."
+    },
+    {
+      "id": "x200_ports",
+      "model": "X200",
+      "topic": "ports",
+      "page": 35,
+      "text": "Port forwarding on the X200. In the app, tap Advanced, then Port forwarding, choose the console or PC, and add the ports your game needs. For gaming, also turn on Game mode under Advanced."
+    },
+    {
+      "id": "x300_ports",
+      "model": "X300",
+      "topic": "ports",
+      "page": 55,
+      "text": "Port forwarding on the X300. Go to Settings, then Advanced, then Port forwarding, and add a rule. UPnP is on by default."
+    },
+    {
+      "id": "x100_mesh",
+      "model": "X100",
+      "topic": "mesh",
+      "page": 16,
+      "text": "Mesh on the X100. The X100 can't be part of a mesh. Use a Wi-Fi extender instead."
+    },
+    {
+      "id": "x200_mesh",
+      "model": "X200",
+      "topic": "mesh",
+      "page": 36,
+      "text": "Mesh on the X200. Add up to 3 more X200 units in the app: tap Add device, then Mesh point."
+    },
+    {
+      "id": "x300_mesh",
+      "model": "X300",
+      "topic": "mesh",
+      "page": 56,
+      "text": "Mesh on the X300. Press the Pair button on both units within 2 minutes. The ring light turns white."
+    },
+    {
+      "id": "x100_wps",
+      "model": "X100",
+      "topic": "wps",
+      "page": 17,
+      "text": "WPS on the X100. Press the WPS button on the front, then press WPS on your printer within 2 minutes."
+    },
+    {
+      "id": "x200_wps",
+      "model": "X200",
+      "topic": "wps",
+      "page": 37,
+      "text": "WPS on the X200 is off by default. Turn it on in the app under Advanced, then WPS."
+    },
+    {
+      "id": "x300_wps",
+      "model": "X300",
+      "topic": "wps",
+      "page": 57,
+      "text": "WPS on the X300 is not supported, for security reasons. Use the app or a QR code to connect devices."
+    },
+    {
+      "id": "faq_restart",
+      "model": null,
+      "topic": "faq",
+      "page": 60,
+      "text": "FAQ: what is the difference between a restart and a reset of the router? A restart turns the router off and on and keeps your settings. A reset of the router erases your settings. Try a restart first."
+    },
+    {
+      "id": "faq_slow",
+      "model": null,
+      "topic": "faq",
+      "page": 61,
+      "text": "FAQ: my router is slow. Restart the router, move it to a central place, and check for a firmware update. If it is still slow after a reset, contact support."
+    },
+    {
+      "id": "faq_forgot",
+      "model": null,
+      "topic": "faq",
+      "page": 62,
+      "text": "FAQ: I forgot the router password. There are two passwords: the Wi-Fi password and the admin password. Both are on the label under the router. If you change the admin password, write it down."
+    },
+    {
+      "id": "faq_procedure",
+      "model": null,
+      "topic": "faq",
+      "page": 63,
+      "text": "Before any reset procedure, write down your Wi-Fi name and password. After the reset procedure, the router uses the default settings again, and every device must connect again."
+    },
+    {
+      "id": "faq_lights",
+      "model": null,
+      "topic": "faq",
+      "page": 64,
+      "text": "FAQ: which light means what? Every router model has its own status lights. See the lights page of your model."
+    },
+    {
+      "id": "faq_speed",
+      "model": null,
+      "topic": "faq",
+      "page": 65,
+      "text": "FAQ: why is my Wi-Fi speed lower than the maximum speed on the box? The maximum Wi-Fi speed is measured in a lab, close to the router. Walls and distance lower the speed."
+    },
+    {
+      "id": "speed_test",
+      "model": null,
+      "topic": "general",
+      "page": 66,
+      "text": "Speed test. In the Demo Networks app, tap Tools, then Speed test, to compare the Wi-Fi speed you really get with the maximum speed."
+    },
+    {
+      "id": "security_tips",
+      "model": null,
+      "topic": "general",
+      "page": 67,
+      "text": "Security tips. Change the admin password and the Wi-Fi password when you set up the router, and don't share the admin password."
+    },
+    {
+      "id": "faq_default_password",
+      "model": null,
+      "topic": "faq",
+      "page": 68,
+      "text": "FAQ: what is the default admin password? On every model it is printed on the label. Change the admin password the first time you sign in."
+    },
+    {
+      "id": "faq_wifi_versions",
+      "model": null,
+      "topic": "faq",
+      "page": 69,
+      "text": "FAQ: do my devices get the maximum speed? Only devices with the same Wi-Fi version as the router get its maximum speed. Older phones and laptops are slower."
+    },
+    {
+      "id": "warranty",
+      "model": null,
+      "topic": "general",
+      "page": 70,
+      "text": "Warranty. Every Demo Networks router has a 2 year warranty. Keep your receipt. A reset or a firmware update does not affect the warranty."
+    },
+    {
+      "id": "mounting",
+      "model": null,
+      "topic": "general",
+      "page": 71,
+      "text": "Wall mounting. Use the two screws in the box. Keep the router at least 30 centimeters from the ceiling."
+    },
+    {
+      "id": "recycling",
+      "model": null,
+      "topic": "general",
+      "page": 72,
+      "text": "Recycling. Don't throw the router away with household waste. Take it to an electronics recycling point."
+    },
+    {
+      "id": "support",
+      "model": null,
+      "topic": "general",
+      "page": 73,
+      "text": "Contact support. Call 1800 000 000 from 9 AM to 9 PM, or chat in the Demo Networks app. Have the model name and the serial number ready."
+    },
+    {
+      "id": "glossary",
+      "model": null,
+      "topic": "general",
+      "page": 74,
+      "text": "Glossary. SSID: the name of a Wi-Fi network. WAN: the port that goes to your modem. Firmware: the software inside the router. Factory settings: the settings the router had when new."
+    },
+    {
+      "id": "warning_p8",
+      "model": null,
+      "topic": "warning",
+      "page": 8,
+      "text": "Safety warning: do not unplug the router during a reset or a firmware update. Keep the router away from water and heat, and use only the power adapter in the box."
+    },
+    {
+      "id": "warning_p28",
+      "model": null,
+      "topic": "warning",
+      "page": 28,
+      "text": "Safety warning: do not unplug the router during a reset or a firmware update. Keep the router away from water and heat, and use only the power adapter in the box."
+    },
+    {
+      "id": "warning_p48",
+      "model": null,
+      "topic": "warning",
+      "page": 48,
+      "text": "Safety warning: do not unplug the router during a reset or a firmware update. Keep the router away from water and heat, and use only the power adapter in the box."
+    },
+    {
+      "id": "warning_p9",
+      "model": null,
+      "topic": "warning",
+      "page": 9,
+      "text": "Safety warning: do not unplug the router during a reset or a firmware update. Keep the router away from water and heat, and use only the power adapter in the box."
+    },
+    {
+      "id": "warning_p29",
+      "model": null,
+      "topic": "warning",
+      "page": 29,
+      "text": "Safety warning: do not unplug the router during a reset or a firmware update. Keep the router away from water and heat, and use only the power adapter in the box."
+    }
+  ]
+}

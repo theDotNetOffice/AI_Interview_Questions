@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is the reset procedure for the X200 router?",
+    "right_chunk": "x200_reset"
+  },
+  {
+    "question": "How do I update the firmware on the X300?",
+    "right_chunk": "x300_firmware"
+  },
+  {
+    "question": "What does a blinking amber light mean on the X100?",
+    "right_chunk": "x100_lights"
+  },
+  {
+    "question": "How do I set up guest Wi-Fi on the X200?",
+    "right_chunk": "x200_guest"
+  },
+  {
+    "question": "How do I change the admin password on the X300?",
+    "right_chunk": "x300_password"
+  },
+  {
+    "question": "What is the maximum Wi-Fi speed of the X200?",
+    "right_chunk": "x200_specs"
+  },
+  {
+    "question": "How do I turn on parental controls on the X100?",
+    "right_chunk": "x100_parental"
+  },
+  {
+    "question": "How do I forward a port on the X200 for gaming?",
+    "right_chunk": "x200_ports"
+  }
+]

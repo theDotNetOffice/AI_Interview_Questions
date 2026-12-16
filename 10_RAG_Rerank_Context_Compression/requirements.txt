@@ -1,0 +1,2 @@
+# This example uses only the Python standard library (Python 3.9 or newer).
+# Nothing to install. Open rerank_compress.py and press Run.
