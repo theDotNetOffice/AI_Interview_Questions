@@ -14,6 +14,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 5 | Why RAG Quality Drops After 3 Months With No Code Change \| Detecting and Fixing Drift | [05_RAG_Drift_Detection](05_RAG_Drift_Detection) |
 | 6 | Why RAG Chatbots Fail on Follow-Up Questions \| Query Rewriting With Chat History | [06_RAG_Follow_Up_Query_Rewrite](06_RAG_Follow_Up_Query_Rewrite) |
 | 7 | Why Vector Search Confuses Order #1766 and #1767 \| Exact Match With Hybrid Search | [07_RAG_Exact_ID_Hybrid_Search](07_RAG_Exact_ID_Hybrid_Search) |
+| 8 | Why Vector Search Struggles With Financial PDFs \| Choosing the Right Search for RAG | [08_RAG_Financial_PDF_Search](08_RAG_Financial_PDF_Search) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 

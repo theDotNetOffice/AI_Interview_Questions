@@ -1,0 +1,18 @@
+--- page 3 ---
+Demo Capital Q1 FY25 results. Letter to shareholders. This quarter our broking business kept growing, and revenue and profit rose in every segment except new ventures. We continue to invest in lending and mutual funds, and we expect profit growth to continue across the business.
+--- page 16 ---
+TABLE: Segment results | unit: crore
+Segment | Line item | Q1 FY24 | Q1 FY25
+Broking | Revenue | 1,045 | 1,236
+Broking | EBITDA | 488 | 571
+Broking | Net profit | 362 | 398
+Mutual funds | Revenue | 190 | 228
+Mutual funds | EBITDA | 70 | 90
+Mutual funds | Net profit | 47 | 61
+Lending | Revenue | 131 | 163
+Lending | EBITDA | 55 | 74
+Lending | Net profit | 40 | 53
+New ventures | Revenue | 10 | 17
+New ventures | EBITDA | (8) | (12)
+New ventures | Net profit | (10) | (16)
+Note: figures in brackets are losses.
