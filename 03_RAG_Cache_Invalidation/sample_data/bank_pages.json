@@ -1,0 +1,17 @@
+[
+  {
+    "doc_id": "fd-rates",
+    "version": 4,
+    "text": "# Fixed deposit rates\nOne-year fixed deposit rate: 7.10% per year.\nTwo-year fixed deposit rate: 7.25% per year."
+  },
+  {
+    "doc_id": "savings-charges",
+    "version": 2,
+    "text": "# Savings account charges\nSavings account charges: no fee if the monthly average balance is Rs 10,000.\nBelow that, the charge is Rs 250 per quarter."
+  },
+  {
+    "doc_id": "home-loans",
+    "version": 3,
+    "text": "# Home loans\nHome loan interest rate: 8.50% per year, floating.\nProcessing fee: 0.5% of the loan amount."
+  }
+]
