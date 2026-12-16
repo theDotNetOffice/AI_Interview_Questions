@@ -1,0 +1,42 @@
+[
+  [
+    "How many days do I have to return a dress?",
+    "returns"
+  ],
+  [
+    "Can I exchange shoes for a different size?",
+    "exchanges"
+  ],
+  [
+    "When will I get my refund after returning an item?",
+    "refunds"
+  ],
+  [
+    "How long does standard delivery take?",
+    "delivery"
+  ],
+  [
+    "Do you accept UPI and cash on delivery?",
+    "payments"
+  ],
+  [
+    "How do I cancel my order before it ships?",
+    "cancellations"
+  ],
+  [
+    "Which size should I choose if I am between two sizes?",
+    "size-guide"
+  ],
+  [
+    "How long is a gift card valid?",
+    "gift-cards"
+  ],
+  [
+    "I received a damaged item, what should I do?",
+    "damaged"
+  ],
+  [
+    "How do I earn and use loyalty points?",
+    "loyalty"
+  ]
+]
