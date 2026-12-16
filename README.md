@@ -10,6 +10,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 1 | Why Weekly Knowledge Base Updates Break RAG Systems \| How to Ship Updates Safely | [01_RAG_Safe_Knowledge_Base_Updates](01_RAG_Safe_Knowledge_Base_Updates) |
 | 2 | Why Your RAG Gives Stale Answers When Data Changes Every Hour \| Keeping Retrieval Fresh | [02_RAG_Fresh_Retrieval_Hourly_Data](02_RAG_Fresh_Retrieval_Hourly_Data) |
 | 3 | Why RAG Caches Serve Outdated Answers \| Cache Invalidation When Documents Change | [03_RAG_Cache_Invalidation](03_RAG_Cache_Invalidation) |
+| 4 | Why Your Embedding Bill Hits $20K a Month \| Re-Embed Only What Changed | [04_RAG_Re_Embed_Only_What_Changed](04_RAG_Re_Embed_Only_What_Changed) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 
