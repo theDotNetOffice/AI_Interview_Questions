@@ -197,7 +197,8 @@ class FrozenVocabEmbedder:
     """Like a real model that has never seen your new product names: unknown words add nothing."""
 
     def __init__(self, training_texts: List[str]):
-        self.vocab = {w: i for i, w in enumerate(sorted({w for t in training_texts for w in words(t)}))}
+        known = sorted({w for t in training_texts for w in words(t)})
+        self.vocab = {w: i for i, w in enumerate(known)}
 
     def embed(self, text: str) -> Dict[int, float]:
         counts = Counter(self.vocab[w] for w in words(text) if w in self.vocab)
@@ -219,8 +220,8 @@ class VectorIndex:
 
     def search(self, query: str, k: int = TOP_K) -> List[Tuple[dict, float]]:
         q = self.model.embed(query)
-        scored = sorted(((d, cosine(q, v)) for d, v in zip(self.docs, self.vectors)), key=lambda x: -x[1])
-        return scored[:k]
+        scored = [(d, cosine(q, v)) for d, v in zip(self.docs, self.vectors)]
+        return sorted(scored, key=lambda x: -x[1])[:k]
 
 
 def correct_ids(docs: List[dict], page: str) -> set:
@@ -230,7 +231,11 @@ def correct_ids(docs: List[dict], page: str) -> set:
 
 
 def recall_at_k(search, docs: List[dict], questions, k: int = TOP_K) -> float:
-    hits = sum(1 for q, page in questions if correct_ids(docs, page) & {d["id"] for d, _ in search(q, k)})
+    hits = 0
+    for q, page in questions:
+        found = {d["id"] for d, _ in search(q, k)}
+        if correct_ids(docs, page) & found:            # the right page is in the top k
+            hits += 1
     return hits / len(questions)
 
 
@@ -312,7 +317,8 @@ def hybrid_search(vector: VectorIndex, keyword: KeywordIndex):
     def search(query: str, k: int = TOP_K) -> List[Tuple[dict, float]]:
         fused: Dict[str, float] = {}
         docs: Dict[str, dict] = {}
-        for results in (vector.search(query, len(vector.docs)), keyword.search(query, len(keyword.docs))):
+        n = len(vector.docs)
+        for results in (vector.search(query, n), keyword.search(query, n)):
             for rank, (d, score) in enumerate(results):
                 if score > 0:
                     fused[d["id"]] = fused.get(d["id"], 0.0) + 1 / (60 + rank)
