@@ -2,10 +2,12 @@
 DotNet Office - AI Interview Masterclass - Episode 1
 Why Weekly Knowledge Base Updates Break RAG Systems | How to Ship Updates Safely
 
-Treat every knowledge base update like a code release:
-  build a new version in staging -> data checks -> golden set score
-  -> worse than live?  BLOCK it, the old version stays live
-  -> as good or better? canary 5% -> alias swap -> keep the old version for rollback
+Every update earns its way to users through three gates, and can always be undone:
+  Gate 1  Is the data clean?             cheap checks on the pages
+  Gate 2  Are the answers still right?   golden set score, compared with live
+  Gate 3  Do real users agree?           10% of users try it first
+  Fail any gate: users keep the index they already have.
+  Pass all three: move the pointer, and keep last week's index so you can undo it.
 
 HOW TO RUN
   Open this file in VS Code or PyCharm and press Run. That's it.
@@ -15,7 +17,7 @@ HOW TO RUN
   - On the first run it creates a small sample dataset in ./sample_data
   - Every run writes its results to ./output:
         output/release_report.txt   the full log you see in the console
-        output/indexes/v41.json ... one file per index version
+        output/indexes/w10.json ... one file per index version
         output/aliases.json         which version "kb-live" points to, with history
 
 (c) DotNet Office. All Rights Reserved. https://www.dotnetoffice.com/
@@ -91,16 +93,16 @@ _PAGES = {
 }
 
 SAMPLE_KB = {
-    # v41: live today
-    "kb_v41": {
+    # w10: live today
+    "kb_w10": {
         "refund_policy.md": _PAGES["refund_policy"],
         "shipping.md": _PAGES["shipping_old"],
         "warranty.md": _PAGES["warranty"],
         "account.md": _PAGES["account"],
         "payments.md": _PAGES["payments"],
     },
-    # v42: this week's update with two quiet mistakes
-    "kb_v42": {
+    # w11: this week's update with two quiet mistakes
+    "kb_w11": {
         "refund_policy.md": _PAGES["refund_policy_broken_pdf"],     # mistake 1: empty after parsing
         "shipping.md": _PAGES["shipping_new"],
         "shipping_old_copy.md": _PAGES["shipping_very_old_copy"],   # mistake 2: old copy uploaded again
@@ -108,8 +110,8 @@ SAMPLE_KB = {
         "account.md": _PAGES["account"],
         "payments.md": _PAGES["payments"],
     },
-    # v43: the same update, fixed
-    "kb_v43": {
+    # w11_fixed: the same update, fixed
+    "kb_w11_fixed": {
         "refund_policy.md": _PAGES["refund_policy"],
         "shipping.md": _PAGES["shipping_new"],
         "warranty.md": _PAGES["warranty"],
@@ -179,7 +181,7 @@ def chunk_document(doc_id: str, text: str) -> List[Chunk]:
 
 # =============================================================================
 # 2. A small BM25 keyword index, saved as one file per version
-#    (production: vector or hybrid search; the release process is the same)
+#    (production: vector or hybrid search; the three gates are the same)
 # =============================================================================
 STOP_WORDS = {
     "a", "an", "the", "is", "are", "do", "does", "i", "my", "to", "of", "on", "for",
@@ -298,7 +300,7 @@ def evaluate(index: KnowledgeIndex, golden_set: List[dict]) -> EvalResult:
 
 
 # =============================================================================
-# 5. Release gate, canary and alias store
+# 5. Three gates, and a pointer that can always go back
 # =============================================================================
 @dataclass
 class GateDecision:
@@ -322,7 +324,7 @@ def canary_bucket(user_id: str, percent: int) -> bool:
 
 
 class AliasStore:
-    """'kb-live' -> 'v41'. The app only ever asks for 'kb-live'."""
+    """'kb-live' -> 'w10'. The app only ever asks for 'kb-live'."""
 
     def __init__(self, path: Path):
         self.path = path
@@ -360,7 +362,7 @@ class AliasStore:
 
 
 # =============================================================================
-# 6. The demo: one month of weekly releases
+# 6. The demo: a bad week 11, the corrected week 11, then an undo
 # =============================================================================
 class Report:
     """Prints to the console and keeps a copy for output/release_report.txt."""
@@ -385,7 +387,7 @@ def ask_bot(store: AliasStore, index_dir: Path, question: str) -> str:
 
 def try_release(log: Report, store: AliasStore, version: str, golden: List[dict],
                 data_dir: Path, index_dir: Path) -> bool:
-    log(f"\n=== Weekly update -> building {version} in staging ===")
+    log(f"\n=== New weekly index: {version} (users still read {store.get(ALIAS)}) ===")
     candidate, new_docs = build_index(version, data_dir / f"kb_{version}")
     candidate.save(index_dir)
 
@@ -394,27 +396,26 @@ def try_release(log: Report, store: AliasStore, version: str, golden: List[dict]
     _, live_docs = build_index(live_version, data_dir / f"kb_{live_version}")
 
     problems = data_checks(new_docs, live_docs)
-    log("Data checks: " + ("all clear" if not problems else f"{len(problems)} problem(s)"))
+    log("Gate 1, clean data: " + ("all clear" if not problems else f"{len(problems)} problem(s)"))
     for p in problems:
         log(f"  - {p}")
 
     cand_eval, live_eval = evaluate(candidate, golden), evaluate(live_index, golden)
-    log(f"Golden set: live {live_version} = {live_eval.score:.0%}, "
+    log(f"Gate 2, right answers: live {live_version} = {live_eval.score:.0%}, "
         f"candidate {version} = {cand_eval.score:.0%}")
     for f in cand_eval.failures:
         log(f"  FAIL {f}")
 
     decision = release_gate(cand_eval, live_eval, problems)
     if not decision.approved:
-        log(f"RELEASE BLOCKED: {decision.reason}. {live_version} stays live.")
+        log(f"STOPPED: {decision.reason}. Users keep {live_version}.")
         return False
 
-    log(f"Gate passed: {decision.reason}")
-    in_canary = sum(canary_bucket(f"user-{i}", 5) for i in range(10_000))
-    log(f"Canary: {in_canary} of 10,000 users ({in_canary / 100:.1f}%) read {version} first")
-    log("  (in production you watch the canary's signals for hours or a day before the next step)")
+    in_canary = sum(canary_bucket(f"user-{i}", 10) for i in range(10_000))
+    log(f"Gate 3, real users: {in_canary} of 10,000 ({in_canary / 100:.1f}%) try {version} first")
+    log("  (in production you watch their signals for hours or a day before moving on)")
     previous = store.swap(ALIAS, version)
-    log(f"Alias swap: {ALIAS} {previous} -> {version}")
+    log(f"All three gates passed. {ALIAS}: {previous} -> {version}")
     return True
 
 
@@ -430,23 +431,23 @@ def main() -> None:
     log("DotNet Office - AI Interview Masterclass - Episode 1")
     log("Safe weekly knowledge base updates for RAG\n")
 
-    # Today: v41 is live.
-    build_index("v41", DATA_DIR / "kb_v41")[0].save(index_dir)
-    store.swap(ALIAS, "v41")
+    # Today: the week 10 index is live.
+    build_index("w10", DATA_DIR / "kb_w10")[0].save(index_dir)
+    store.swap(ALIAS, "w10")
     log(f"Live today: {store.get(ALIAS)}")
     log("Bot: " + ask_bot(store, index_dir, "How many days do I have to ask for a refund?"))
 
-    # Week 42: a bad update. It is blocked; users never see it.
-    try_release(log, store, "v42", golden, DATA_DIR, index_dir)
+    # Week 11: a bad update. It stops at gate 1; users never see it.
+    try_release(log, store, "w11", golden, DATA_DIR, index_dir)
     log("Bot: " + ask_bot(store, index_dir, "How many days do I have to ask for a refund?"))
 
-    # Week 43: the same update, fixed. It ships.
-    try_release(log, store, "v43", golden, DATA_DIR, index_dir)
+    # Week 11 again, fixed. It passes all three gates.
+    try_release(log, store, "w11_fixed", golden, DATA_DIR, index_dir)
     log("Bot: " + ask_bot(store, index_dir, "How long does standard delivery take?"))
 
     # Users report a problem? One pointer change.
-    log("\n=== Users report a problem -> rollback ===")
-    log(f"Rolled back {ALIAS} to {store.rollback(ALIAS)}. v43 is kept for debugging.")
+    log("\n=== Users report a problem: undo ===")
+    log(f"{ALIAS} points to {store.rollback(ALIAS)} again. w11_fixed is kept for debugging.")
     log("Bot: " + ask_bot(store, index_dir, "How long does standard delivery take?"))
 
     report_path = OUTPUT_DIR / "release_report.txt"

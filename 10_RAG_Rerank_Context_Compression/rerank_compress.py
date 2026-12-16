@@ -3,12 +3,12 @@ DotNet Office - AI Interview Masterclass - Episode 10
 Why More Chunks Make RAG Answers Worse | Reranking and Context Compression
 
 A technician asks the support bot for the reset steps of the X200 router. The first search
-finds the right section, but ranks it twelfth. Raising top k to twenty puts it in the context,
+finds the right section, but ranks it tenth. Raising top k to fifteen puts it in the context,
 together with the X100 steps and five copies of the same safety warning. This file compares
 three ways to build the context the model reads:
   1. top 5 from the first search
-  2. top 20 from the first search (the weak fix: "just raise top k")
-  3. retrieve 50, rerank, keep the few above a threshold, remove near duplicates,
+  2. top 15 from the first search (the weak fix: "just raise top k")
+  3. retrieve 40, rerank, keep the few above a threshold, remove near duplicates,
      compress each chunk to the relevant sentences, and put the best chunk first
 and measures each one: recall, the rank of the right chunk, answer accuracy, tokens per answer.
 
@@ -41,7 +41,7 @@ HERE = Path(__file__).resolve().parent
 DATA_DIR = HERE / "sample_data"
 OUTPUT_DIR = HERE / "output"
 COMPANY = "Demo Networks"
-WIDE_K = 50                 # stage one: retrieve wide
+WIDE_K = 40                 # stage one: retrieve wide
 KEEP_MAX = 5                # stage two: send at most this many chunks
 THRESHOLD = 0.6             # keep a chunk only if it scores at least 60% of the best one
 NEAR_DUPLICATE = 0.8        # word overlap above this means "the same chunk again"
@@ -65,9 +65,9 @@ SECTIONS = [
      "Reset procedure for the X300 router. Hold the Reset button on the side of the router for 5 seconds. "
      "The ring light turns white when the reset is done, after about 90 seconds."),
     ("x200_reset", "X200", "reset", 28,
-     "X200 factory restore. If you forgot the admin password, you can restore the X200 router to its factory "
+     "X200 router factory restore. If you forgot the admin password, you can restore the X200 router to its factory "
      "settings. 1. Keep the X200 switched on. 2. With a paper clip, hold the recessed pin button under "
-     "the device for 15 seconds. 3. Let go when all the lights flash blue. 4. Wait 3 minutes, then "
+     "the router for 15 seconds. 3. Let go when all the lights flash blue. 4. Wait 3 minutes, then "
      "connect to the Wi-Fi network X200-SETUP and sign in with the password on the label."),
     ("x100_firmware", "X100", "firmware", 9,
      "Firmware update on the X100. Download the firmware file from the support site, open the admin page "
@@ -410,7 +410,7 @@ class Report:
 
 
 METHODS = [("Top 5 (first search)", lambda s, q: top_k(s, q, 5)),
-           ("Top 20 (first search)", lambda s, q: top_k(s, q, 20)),
+           ("Top 15 (first search)", lambda s, q: top_k(s, q, 15)),
            ("Rerank + compress", rerank_and_compress)]
 
 
@@ -443,11 +443,11 @@ def run_demo() -> Report:
     say(f"Manual: {len(chunks)} chunks for 3 router models of {COMPANY} (demo data). Questions: {len(questions)}.")
 
     say()
-    say("=== Rank of the right chunk: first search (top 50) -> after reranking ===")
+    say("=== Rank of the right chunk: first search (top 40) -> after reranking ===")
     for q, right in questions:
         before = rank_of(search.search(q, WIDE_K), right)
         after = rank_of(rerank(q, search.search(q, WIDE_K)), right)
-        say(f"  {q:<52} {before if before else '>50':>4} -> {after if after else '-'}")
+        say(f"  {q:<52} {before if before else '>40':>4} -> {after if after else '-'}")
 
     results = {}
     for name, build in METHODS:
@@ -481,7 +481,7 @@ def run_demo() -> Report:
     say()
     say("=== Measure each stage on its own ===")
     wide = sum(rank_of(search.search(q, WIDE_K), r) is not None for q, r in questions) / len(questions)
-    say(f"  Recall at 50, first search:        {wide:.0%}   (is the right chunk among the candidates?)")
+    say(f"  Recall at 40, first search:        {wide:.0%}   (is the right chunk among the candidates?)")
     say(f"  Recall at 5, after reranking:      {summary(results['Rerank + compress'])['recall']:.0%}"
         f"   (is it in what we send?)")
     say(f"  Recall at 5, first search only:    {summary(results['Top 5 (first search)'])['recall']:.0%}")

@@ -20,7 +20,7 @@
       "model": "X200",
       "topic": "reset",
       "page": 28,
-      "text": "X200 factory restore. If you forgot the admin password, you can restore the X200 router to its factory settings. 1. Keep the X200 switched on. 2. With a paper clip, hold the recessed pin button under the device for 15 seconds. 3. Let go when all the lights flash blue. 4. Wait 3 minutes, then connect to the Wi-Fi network X200-SETUP and sign in with the password on the label."
+      "text": "X200 router factory restore. If you forgot the admin password, you can restore the X200 router to its factory settings. 1. Keep the X200 switched on. 2. With a paper clip, hold the recessed pin button under the router for 15 seconds. 3. Let go when all the lights flash blue. 4. Wait 3 minutes, then connect to the Wi-Fi network X200-SETUP and sign in with the password on the label."
     },
     {
       "id": "x100_firmware",

@@ -17,30 +17,30 @@ class KnowledgeBaseReleaseTests(unittest.TestCase):
         cls.data = Path(cls.tmp.name)
         kb.create_sample_data(cls.data)
         cls.golden = kb.SAMPLE_GOLDEN_SET
-        cls.v41, cls.v41_docs = kb.build_index("v41", cls.data / "kb_v41")
-        cls.v42, cls.v42_docs = kb.build_index("v42", cls.data / "kb_v42")
-        cls.v43, cls.v43_docs = kb.build_index("v43", cls.data / "kb_v43")
+        cls.w10, cls.w10_docs = kb.build_index("w10", cls.data / "kb_w10")
+        cls.w11, cls.w11_docs = kb.build_index("w11", cls.data / "kb_w11")
+        cls.w11_fixed, cls.w11_fixed_docs = kb.build_index("w11_fixed", cls.data / "kb_w11_fixed")
 
     @classmethod
     def tearDownClass(cls):
         cls.tmp.cleanup()
 
     def test_live_version_scores_full_marks(self):
-        self.assertEqual(kb.evaluate(self.v41, self.golden).score, 1.0)
+        self.assertEqual(kb.evaluate(self.w10, self.golden).score, 1.0)
 
     def test_bad_update_is_caught_by_data_checks(self):
-        problems = kb.data_checks(self.v42_docs, self.v41_docs)
+        problems = kb.data_checks(self.w11_docs, self.w10_docs)
         self.assertTrue(any(p.startswith("EMPTY") and "refund_policy" in p for p in problems))
         self.assertTrue(any(p.startswith("DUPLICATE") and "shipping_old_copy" in p for p in problems))
 
     def test_bad_update_scores_lower_and_is_blocked(self):
-        cand, live = kb.evaluate(self.v42, self.golden), kb.evaluate(self.v41, self.golden)
+        cand, live = kb.evaluate(self.w11, self.golden), kb.evaluate(self.w10, self.golden)
         self.assertLess(cand.score, live.score)
         self.assertFalse(kb.release_gate(cand, live, data_problems=[]).approved)
 
     def test_fixed_update_passes_the_gate(self):
-        problems = kb.data_checks(self.v43_docs, self.v41_docs)
-        cand, live = kb.evaluate(self.v43, self.golden), kb.evaluate(self.v41, self.golden)
+        problems = kb.data_checks(self.w11_fixed_docs, self.w10_docs)
+        cand, live = kb.evaluate(self.w11_fixed, self.golden), kb.evaluate(self.w10, self.golden)
         self.assertEqual(problems, [])
         self.assertTrue(kb.release_gate(cand, live, problems).approved)
 
@@ -52,16 +52,16 @@ class KnowledgeBaseReleaseTests(unittest.TestCase):
     def test_alias_swap_and_rollback(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = kb.AliasStore(Path(tmp) / "aliases.json")
-            store.swap("kb-live", "v41")
-            self.assertEqual(store.swap("kb-live", "v43"), "v41")
-            self.assertEqual(store.rollback("kb-live"), "v41")
-            self.assertEqual(store.get("kb-live"), "v41")
+            store.swap("kb-live", "w10")
+            self.assertEqual(store.swap("kb-live", "w11_fixed"), "w10")
+            self.assertEqual(store.rollback("kb-live"), "w10")
+            self.assertEqual(store.get("kb-live"), "w10")
 
     def test_index_versions_are_never_overwritten(self):
         with tempfile.TemporaryDirectory() as tmp:
-            self.v41.save(Path(tmp))
+            self.w10.save(Path(tmp))
             with self.assertRaises(FileExistsError):
-                self.v41.save(Path(tmp))
+                self.w10.save(Path(tmp))
 
 
 if __name__ == "__main__":

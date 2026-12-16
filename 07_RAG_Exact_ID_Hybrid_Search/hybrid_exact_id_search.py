@@ -1,9 +1,9 @@
 """
 DotNet Office - AI Interview Masterclass - Episode 7
-Why Vector Search Confuses Order #1766 and #1767 | Exact Match With Hybrid Search
+Why Vector Search Confuses Order #4822 and #4828 | Exact Match With Hybrid Search
 
 Vector search finds meaning. It doesn't check characters. An order number carries
-almost no meaning, so "order #1766" and "order #1767" get nearly the same vector.
+almost no meaning, so "order #4822" and "order #4828" get nearly the same vector.
 This file compares four ways to search a support knowledge base:
   1. vector search only
   2. keyword search only (BM25, with a tokenizer that keeps IDs whole)
@@ -48,15 +48,15 @@ NOT_FOUND = "NOT FOUND"
 # =============================================================================
 NOTES = {
     # order notes: the IDs are one digit apart on purpose
-    "order-1766": "Order #1766, wireless earbuds. Shipped on Monday, now stuck at the Pune warehouse "
+    "order-4822": "Order #4822, wireless earbuds. Shipped on Monday, now stuck at the Pune warehouse "
                   "for a stock check.",
-    "order-1767": "Order #1767, phone case. Delivered yesterday and signed for by the customer.",
-    "order-1776": "Order #1776, smart watch. Out for delivery today, on time.",
-    "order-1676": "Order #1676, laptop stand. Cancelled at the customer's request. Refund sent to the card.",
-    "order-1667": "Order #1667, running shoes. Shipped, so it can't be cancelled. "
+    "order-4828": "Order #4828, phone case. Delivered yesterday and signed for by the customer.",
+    "order-4882": "Order #4882, smart watch. Out for delivery today, on time.",
+    "order-4282": "Order #4282, laptop stand. Cancelled at the customer's request. Refund sent to the card.",
+    "order-4228": "Order #4228, running shoes. Shipped, so it can't be cancelled. "
                   "The customer can return it after delivery.",
-    "order-1765": "Order #1765, desk lamp. Packed today. It ships tomorrow and arrives in 4 days.",
-    "order-1768": "Order #1768, water bottle. Delivered last week. No refund or return requested.",
+    "order-4825": "Order #4825, desk lamp. Packed today. It ships tomorrow and arrives in 4 days.",
+    "order-4823": "Order #4823, water bottle. Delivered last week. No refund or return requested.",
     # error codes: also one digit apart
     "err-4012": "Error ERR-4012: the payment gateway timed out before the bank replied. "
                 "Nothing was charged. Try again after 2 minutes.",
@@ -76,15 +76,15 @@ NOTES = {
 # (question, the note that should answer it, kind). kind "id" has an order number or error code.
 ID, OPEN = "id", "open"
 QUESTIONS = [
-    ("Has order #1766 been delivered?", "order-1766", ID),
-    ("Where is order #1767 right now?", "order-1767", ID),
-    ("Is order #1776 delayed?", "order-1776", ID),
-    ("Can I cancel order #1667?", "order-1667", ID),
-    ("When will order #1765 arrive?", "order-1765", ID),
-    ("Was a refund issued for order #1768?", "order-1768", ID),
+    ("Has order #4822 been delivered?", "order-4822", ID),
+    ("Where is order #4828 right now?", "order-4828", ID),
+    ("Is order #4882 delayed?", "order-4882", ID),
+    ("Can I cancel order #4228?", "order-4228", ID),
+    ("When will order #4825 arrive?", "order-4825", ID),
+    ("Was a refund issued for order #4823?", "order-4823", ID),
     ("My payment failed with ERR-4012, what happened?", "err-4012", ID),
     ("What does ERR-4102 mean?", "err-4102", ID),
-    ("Where is my order #1799?", NOT_FOUND, ID),
+    ("Where is my order #4899?", NOT_FOUND, ID),
     ("How will I know when my parcel has left?", "dispatch", OPEN),
     ("How long until the courier brings my package?", "delivery-times", OPEN),
     ("Can I get my money back for a broken item?", "refund-damaged", OPEN),
@@ -144,7 +144,7 @@ def embed_tokens(text: str) -> List[Tuple[str, float]]:
     """Like a real tokenizer + embedding: words become meanings, numbers become small pieces."""
     out = []
     for tok in re.findall(r"[a-z]+|\d+", text.lower()):
-        if tok.isdigit():                              # 1766 -> "17", "66": the ID is split up
+        if tok.isdigit():                              # 4822 -> "48", "22": the ID is split up
             out += [("#" + tok[i:i + 2], NUMBER_PIECE_WEIGHT) for i in range(0, len(tok), 2)]
         elif tok in MEANING:
             out.append((MEANING[tok], 1.0))
@@ -183,7 +183,7 @@ ID_TOKEN = re.compile(r"[a-z]+-\d+|#?\d+|[a-z]+")
 
 
 def keyword_tokens(text: str) -> List[str]:
-    """'#1766' stays '1766' and 'ERR-4012' stays 'err-4012': one token each."""
+    """'#4822' stays '4822' and 'ERR-4012' stays 'err-4012': one token each."""
     return [t.lstrip("#") for t in ID_TOKEN.findall(text.lower()) if t not in STOP]
 
 
@@ -310,7 +310,7 @@ def run_demo() -> Report:
     n_id = sum(k == ID for _, _, k in questions)
     say(f"Knowledge base: {len(docs)} support notes. Questions: {n_id} with an ID, "
         f"{len(questions) - n_id} without.")
-    say(f"Tokenizer check: {keyword_tokens('Order #1766 failed with ERR-4012')}")
+    say(f"Tokenizer check: {keyword_tokens('Order #4822 failed with ERR-4012')}")
 
     results = {name: evaluate(searcher, questions, m) for name, m in METHODS}
     for name, _ in METHODS:
@@ -324,9 +324,9 @@ def run_demo() -> Report:
 
     say()
     say("=== Not found: the answer the user sees ===")
-    q = "Where is my order #1799?"
+    q = "Where is my order #4899?"
     say(f"  {q}  ->  {searcher.not_found_message(q)}")
-    q = "Where is order #1677?"
+    q = "Where is order #4288?"
     say(f"  {q}  ->  {searcher.not_found_message(q)}")
 
     say()

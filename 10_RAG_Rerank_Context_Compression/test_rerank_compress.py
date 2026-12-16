@@ -14,8 +14,8 @@ class RerankTests(unittest.TestCase):
     def chunk(self, cid):
         return next(c for c in self.chunks if c["id"] == cid)
 
-    def test_first_search_ranks_the_right_chunk_twelfth(self):
-        self.assertEqual(rc.rank_of(self.search.search(self.q, rc.WIDE_K), "x200_reset"), 12)
+    def test_first_search_ranks_the_right_chunk_tenth(self):
+        self.assertEqual(rc.rank_of(self.search.search(self.q, rc.WIDE_K), "x200_reset"), 10)
 
     def test_reranking_moves_it_to_first(self):
         ranked = rc.rerank(self.q, self.search.search(self.q, rc.WIDE_K))
@@ -43,11 +43,11 @@ class RerankTests(unittest.TestCase):
 
     def test_rerank_and_compress_beats_raising_top_k(self):
         qs = rc.QUESTIONS
-        top20 = rc.summary(rc.evaluate(self.search, qs, lambda s, q: rc.top_k(s, q, 20)))
+        top15 = rc.summary(rc.evaluate(self.search, qs, lambda s, q: rc.top_k(s, q, 15)))
         best = rc.summary(rc.evaluate(self.search, qs, rc.rerank_and_compress))
         self.assertEqual(best["recall"], 1.0)
         self.assertEqual(best["accuracy"], 1.0)
-        self.assertLess(best["tokens"] * 5, top20["tokens"])
+        self.assertLess(best["tokens"] * 4, top15["tokens"])
 
     def test_demo_runs_and_writes_report(self):
         rc.run_demo()

@@ -1,4 +1,4 @@
-# Episode 7: Why Vector Search Confuses Order #1766 and #1767 | Exact Match With Hybrid Search
+# Episode 7: Why Vector Search Confuses Order #4822 and #4828 | Exact Match With Hybrid Search
 
 DotNet Office · AI Interview Masterclass
 
@@ -17,13 +17,13 @@ python test_hybrid_exact_id_search.py     # 8 tests
 ## What you get
 | Path | What it is |
 |---|---|
-| `sample_data/notes/*.txt` | 17 support notes from a demo shop: orders one digit apart (#1765, #1766, #1767, #1768, #1776, #1667, #1676), error codes (ERR-4012, ERR-4013, ERR-4021, ERR-4102) and policy pages. Created on the first run if missing |
+| `sample_data/notes/*.txt` | 17 support notes from a demo shop: orders one digit apart (#4825, #4822, #4828, #4823, #4882, #4228, #4282), error codes (ERR-4012, ERR-4013, ERR-4021, ERR-4102) and policy pages. Created on the first run if missing |
 | `sample_data/questions.json` | 15 test questions, each with the note that should answer it. 9 have an ID, 6 are asked in plain words |
 | `output/hybrid_report.txt` | The full log you see in the console |
 | `output/hybrid_metrics.json` | Accuracy for each method, and every answer |
 
 ## What it demonstrates
-Vector search finds meaning. It doesn't check characters. The ID carries almost no meaning, so "order #1766" and "order #1767" get nearly the same vector.
+Vector search finds meaning. It doesn't check characters. The ID carries almost no meaning, so "order #4822" and "order #4828" get nearly the same vector.
 
 | Method | ID questions | Plain-word questions | Why |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Vector search finds meaning. It doesn't check characters. The ID carries almost 
 | Hybrid + ID filter | right, and "not found" for a missing ID | right | exact lookup for IDs |
 
 Three details make it work:
-- the keyword tokenizer keeps `#1766` and `ERR-4012` as whole tokens
+- the keyword tokenizer keeps `#4822` and `ERR-4012` as whole tokens
 - IDs are stored as metadata on each note, so the search can filter on them exactly
 - when no note has the ID, it says so (and offers IDs one digit away) instead of answering from the closest one
 

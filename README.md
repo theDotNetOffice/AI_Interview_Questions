@@ -13,7 +13,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 4 | Why Your Embedding Bill Hits $20K a Month \| Re-Embed Only What Changed | [04_RAG_Re_Embed_Only_What_Changed](04_RAG_Re_Embed_Only_What_Changed) |
 | 5 | Why RAG Quality Drops After 3 Months With No Code Change \| Detecting and Fixing Drift | [05_RAG_Drift_Detection](05_RAG_Drift_Detection) |
 | 6 | Why RAG Chatbots Fail on Follow-Up Questions \| Query Rewriting With Chat History | [06_RAG_Follow_Up_Query_Rewrite](06_RAG_Follow_Up_Query_Rewrite) |
-| 7 | Why Vector Search Confuses Order #1766 and #1767 \| Exact Match With Hybrid Search | [07_RAG_Exact_ID_Hybrid_Search](07_RAG_Exact_ID_Hybrid_Search) |
+| 7 | Why Vector Search Confuses Order #4822 and #4828 \| Exact Match With Hybrid Search | [07_RAG_Exact_ID_Hybrid_Search](07_RAG_Exact_ID_Hybrid_Search) |
 | 8 | Why Vector Search Struggles With Financial PDFs \| Choosing the Right Search for RAG | [08_RAG_Financial_PDF_Search](08_RAG_Financial_PDF_Search) |
 | 9 | Why RAG Gets Confused by Conflicting Documents \| Handling Contradicting Clauses | [09_RAG_Conflicting_Clauses](09_RAG_Conflicting_Clauses) |
 | 10 | Why More Chunks Make RAG Answers Worse \| Reranking and Context Compression | [10_RAG_Rerank_Context_Compression](10_RAG_Rerank_Context_Compression) |

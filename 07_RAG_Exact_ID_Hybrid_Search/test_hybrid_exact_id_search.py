@@ -10,14 +10,14 @@ class HybridSearchTests(unittest.TestCase):
         self.s = h.Searcher(docs)
 
     def test_vector_search_returns_the_neighbouring_order(self):
-        self.assertEqual(self.s.vector_only("Has order #1766 been delivered?"), "order-1767")
+        self.assertEqual(self.s.vector_only("Has order #4822 been delivered?"), "order-4828")
 
     def test_tokenizer_keeps_ids_whole(self):
-        self.assertEqual(h.keyword_tokens("Order #1766 failed with ERR-4012"),
-                         ["order", "1766", "failed", "err-4012"])
+        self.assertEqual(h.keyword_tokens("Order #4822 failed with ERR-4012"),
+                         ["order", "4822", "failed", "err-4012"])
 
     def test_ids_are_found_in_the_question(self):
-        self.assertEqual(h.find_ids("Is order #1776 late? I also saw ERR-4021."), ["1776", "err-4021"])
+        self.assertEqual(h.find_ids("Is order #4882 late? I also saw ERR-4021."), ["4882", "err-4021"])
 
     def test_rrf_adds_one_over_sixty_plus_rank(self):
         merged = dict(h.rrf([("a", 9.0), ("b", 1.0)], [("b", 5.0)]))
@@ -29,8 +29,8 @@ class HybridSearchTests(unittest.TestCase):
             self.assertEqual(self.s.hybrid_with_id_filter(q), want, q)
 
     def test_missing_id_is_not_found_and_close_ids_are_offered(self):
-        self.assertEqual(self.s.hybrid_with_id_filter("Where is order #1677?"), h.NOT_FOUND)
-        self.assertIn("#1667 or #1676", self.s.not_found_message("Where is order #1677?"))
+        self.assertEqual(self.s.hybrid_with_id_filter("Where is order #4288?"), h.NOT_FOUND)
+        self.assertIn("#4228 or #4282", self.s.not_found_message("Where is order #4288?"))
 
     def test_keyword_search_misses_questions_in_other_words(self):
         self.assertEqual(self.s.keyword_only("Can I get my money back for a broken item?"), h.NOT_FOUND)
