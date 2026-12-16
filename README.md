@@ -8,6 +8,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | # | Episode | Folder |
 |---|---|---|
 | 1 | Why Weekly Knowledge Base Updates Break RAG Systems \| How to Ship Updates Safely | [01_RAG_Safe_Knowledge_Base_Updates](01_RAG_Safe_Knowledge_Base_Updates) |
+| 2 | Why Your RAG Gives Stale Answers When Data Changes Every Hour \| Keeping Retrieval Fresh | [02_RAG_Fresh_Retrieval_Hourly_Data](02_RAG_Fresh_Retrieval_Hourly_Data) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 

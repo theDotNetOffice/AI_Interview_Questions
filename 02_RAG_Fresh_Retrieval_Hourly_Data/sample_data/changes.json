@@ -1,0 +1,31 @@
+[
+  {
+    "at": "10:00:40",
+    "op": "upsert",
+    "doc_id": "earbuds",
+    "text": "# Wireless earbuds\nSale price of the wireless earbuds: Rs 1,499.\nUp to 30 hours of battery with the case."
+  },
+  {
+    "at": "10:15:00",
+    "op": "upsert",
+    "doc_id": "smartwatch",
+    "text": "# Smartwatch\nPrice of the smartwatch: Rs 3,499.\nWater resistant up to 50 metres."
+  },
+  {
+    "at": "10:30:20",
+    "op": "upsert",
+    "doc_id": "return_policy",
+    "text": "# Return policy\nReturn window for sale orders: 7 days from delivery.\nRefunds reach your account in 5 to 7 business days."
+  },
+  {
+    "at": "10:45:00",
+    "op": "upsert",
+    "doc_id": "power_bank",
+    "text": "# Power bank\nPrice of the 20000 mAh power bank: Rs 1,299.\nCharges two phones at once."
+  },
+  {
+    "at": "11:00:10",
+    "op": "delete",
+    "doc_id": "festive10_offer"
+  }
+]

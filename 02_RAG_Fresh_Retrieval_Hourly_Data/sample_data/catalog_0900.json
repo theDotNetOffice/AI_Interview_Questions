@@ -1,0 +1,32 @@
+[
+  {
+    "doc_id": "earbuds",
+    "updated_at": "09:00:00",
+    "text": "# Wireless earbuds\nPrice of the wireless earbuds: Rs 1,999.\nUp to 30 hours of battery with the case."
+  },
+  {
+    "doc_id": "return_policy",
+    "updated_at": "09:00:00",
+    "text": "# Return policy\nReturn window: 10 days from delivery.\nRefunds reach your account in 5 to 7 business days."
+  },
+  {
+    "doc_id": "festive10_offer",
+    "updated_at": "09:00:00",
+    "text": "# FESTIVE10 offer\nUse code FESTIVE10 to get 10% off. The FESTIVE10 offer is valid today."
+  },
+  {
+    "doc_id": "smartwatch",
+    "updated_at": "09:00:00",
+    "text": "# Smartwatch\nPrice of the smartwatch: Rs 3,499.\nWater resistant up to 50 metres."
+  },
+  {
+    "doc_id": "power_bank",
+    "updated_at": "09:00:00",
+    "text": "# Power bank\nPrice of the 20000 mAh power bank: Rs 1,299.\nCharges two phones at once."
+  },
+  {
+    "doc_id": "laptop_bag",
+    "updated_at": "09:00:00",
+    "text": "# Laptop bag\nPrice of the laptop bag: Rs 899.\nFits laptops up to 15.6 inches."
+  }
+]
