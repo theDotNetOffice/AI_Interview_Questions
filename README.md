@@ -1,1 +1,14 @@
 # AI_Interview_Questions
+
+DotNet Office · AI Interview Masterclass
+
+Code for every episode of the AI Interview Masterclass. Each episode has its own folder.
+Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup, no API keys, small sample data included.
+
+| # | Episode | Folder |
+|---|---|---|
+| 1 | Why Weekly Knowledge Base Updates Break RAG Systems \| How to Ship Updates Safely | [01_RAG_Safe_Knowledge_Base_Updates](01_RAG_Safe_Knowledge_Base_Updates) |
+
+YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
+
+© DotNet Office. All Rights Reserved.

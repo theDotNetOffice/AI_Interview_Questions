@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How many days do I have to ask for a refund?",
+    "expected_doc": "refund_policy",
+    "must_contain": "30 days"
+  },
+  {
+    "question": "When will my refund money come back?",
+    "expected_doc": "refund_policy",
+    "must_contain": "5 to 7 business days"
+  },
+  {
+    "question": "Can I get a refund on a gift card?",
+    "expected_doc": "refund_policy",
+    "must_contain": "cannot be refunded"
+  },
+  {
+    "question": "How long does standard delivery take?",
+    "expected_doc": "shipping",
+    "must_contain": "standard delivery takes"
+  },
+  {
+    "question": "How much does express delivery cost?",
+    "expected_doc": "shipping",
+    "must_contain": "99 rupees"
+  },
+  {
+    "question": "Is water damage covered by the warranty?",
+    "expected_doc": "warranty",
+    "must_contain": "not covered"
+  },
+  {
+    "question": "How do I reset my password?",
+    "expected_doc": "account",
+    "must_contain": "forgot password"
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "expected_doc": "payments",
+    "must_contain": "cash on delivery"
+  }
+]
