@@ -297,7 +297,8 @@ def rerank_score(question: str, chunk: dict) -> float:
     """How well does this chunk answer this question? Read both together."""
     q_model, c_model = model_of(question), model_of(chunk["text"])
     score = float(len(meaning(question) & meaning(chunk["text"])))
-    if score and re.search(r"\b(how|procedure|steps)\b", question.lower()) and re.search(r"\b1\.|then", chunk["text"]):
+    asks_steps = re.search(r"\b(how|procedure|steps)\b", question.lower())
+    if score and asks_steps and re.search(r"\b1\.|then", chunk["text"]):
         score += 0.5                             # the question asks for steps, the chunk has steps
     if q_model and c_model:                      # the detail a vector search blurs
         score *= 2.0 if q_model == c_model else 0.3
@@ -309,7 +310,8 @@ def rerank(question: str, candidates: List[dict]) -> List[dict]:
     return sorted(scored, key=lambda c: -c["rerank"])
 
 
-def keep_above_threshold(ranked: List[dict], k: int = KEEP_MAX, threshold: float = THRESHOLD) -> List[dict]:
+def keep_above_threshold(ranked: List[dict], k: int = KEEP_MAX,
+                         threshold: float = THRESHOLD) -> List[dict]:
     """Not a fixed top k: if only two chunks are really relevant, send two."""
     if not ranked or ranked[0]["rerank"] == 0:
         return []
@@ -340,8 +342,8 @@ def sentences(text: str) -> List[str]:
 
 
 def compress(question: str, chunk: dict) -> dict:
-    """Keep only the sentences that relate to the question, plus the chunk's first line (it names the
-    model and the section). Sentences are kept whole, so numbers, units and model names stay exact."""
+    """Keep the sentences that relate to the question, plus the first one (it names the model).
+    Sentences are kept whole, so numbers, units and model names stay exact."""
     q = meaning(question)
     sents = sentences(chunk["text"])
     keep = [sents[0]] + [s for s in sents[1:] if meaning(s) & q or re.match(r"\d\.", s)]
