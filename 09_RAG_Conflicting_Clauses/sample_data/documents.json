@@ -1,0 +1,129 @@
+[
+  {
+    "doc": "msa_2021",
+    "title": "Master Services Agreement (2021)",
+    "type": "master",
+    "status": "superseded",
+    "effective": "2021-04-01",
+    "scope": "all",
+    "amends": null,
+    "clauses": [
+      [
+        "liability cap",
+        "Liability cap: the liability of Swift Logistics is capped at 50% of fees."
+      ]
+    ]
+  },
+  {
+    "doc": "msa_2023",
+    "title": "Master Services Agreement (2023)",
+    "type": "master",
+    "status": "signed",
+    "effective": "2023-04-01",
+    "scope": "all",
+    "amends": null,
+    "clauses": [
+      [
+        "notice period",
+        "Termination: either party may end this agreement with Swift Logistics by giving 30 days' written notice."
+      ],
+      [
+        "liability cap",
+        "Liability is capped at 100% of the fees paid in the last 12 months."
+      ],
+      [
+        "payment terms",
+        "Invoices from Swift Logistics are paid within 45 days of receipt."
+      ],
+      [
+        "late delivery penalty",
+        "If a delivery is late, the penalty is 2% of the order value for each late week."
+      ]
+    ]
+  },
+  {
+    "doc": "amendment_1_2025",
+    "title": "Amendment No. 1 (March 2025)",
+    "type": "amendment",
+    "status": "signed",
+    "effective": "2025-03-01",
+    "scope": "all",
+    "amends": [
+      "msa_2023",
+      [
+        "notice period"
+      ]
+    ],
+    "clauses": [
+      [
+        "notice period",
+        "Clause 12 is changed: the notice period is now 60 days' written notice."
+      ]
+    ]
+  },
+  {
+    "doc": "schedule_b_cold_chain",
+    "title": "Schedule B: cold chain service",
+    "type": "schedule",
+    "status": "signed",
+    "effective": "2023-06-01",
+    "scope": "cold chain",
+    "amends": null,
+    "clauses": [
+      [
+        "late delivery penalty",
+        "For cold chain deliveries, if a delivery is late, the penalty is 5% of the order value for each late week."
+      ]
+    ]
+  },
+  {
+    "doc": "draft_amendment_2",
+    "title": "Draft Amendment No. 2 (never signed)",
+    "type": "amendment",
+    "status": "draft",
+    "effective": "2026-01-01",
+    "scope": "all",
+    "amends": [
+      "msa_2023",
+      [
+        "payment terms"
+      ]
+    ],
+    "clauses": [
+      [
+        "payment terms",
+        "Draft: invoices are paid within 15 days."
+      ]
+    ]
+  },
+  {
+    "doc": "data_addendum_2024",
+    "title": "Data Processing Addendum (2024)",
+    "type": "addendum",
+    "status": "signed",
+    "effective": "2024-06-01",
+    "scope": "all",
+    "amends": null,
+    "clauses": [
+      [
+        "data retention",
+        "Swift Logistics keeps our customer data for 90 days after the contract ends."
+      ]
+    ]
+  },
+  {
+    "doc": "vendor_security_policy",
+    "title": "Vendor Security Policy (2024)",
+    "type": "policy",
+    "status": "signed",
+    "effective": "2024-06-01",
+    "scope": "all",
+    "amends": null,
+    "clauses": [
+      [
+        "data retention",
+        "Vendors must delete customer data within 30 days after the contract ends."
+      ]
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How much notice must we give to end the Swift contract?",
+    "answer": "60 days",
+    "conflict": true
+  },
+  {
+    "question": "What is the notice period to terminate the agreement?",
+    "answer": "60 days",
+    "conflict": true
+  },
+  {
+    "question": "Within how many days are Swift Logistics invoices paid?",
+    "answer": "45 days",
+    "conflict": false
+  },
+  {
+    "question": "What is the liability cap for Swift Logistics?",
+    "answer": "100%",
+    "conflict": false
+  },
+  {
+    "question": "What is the late delivery penalty?",
+    "answer": "2%",
+    "conflict": false
+  },
+  {
+    "question": "What is the late delivery penalty for cold chain deliveries?",
+    "answer": "5%",
+    "conflict": true
+  },
+  {
+    "question": "How long is customer data kept after the contract ends?",
+    "answer": "CONFLICT",
+    "conflict": true
+  },
+  {
+    "question": "When must customer data be deleted after the contract ends?",
+    "answer": "CONFLICT",
+    "conflict": true
+  }
+]
