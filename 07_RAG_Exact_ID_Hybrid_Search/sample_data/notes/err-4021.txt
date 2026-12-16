@@ -1,0 +1,1 @@
+Error ERR-4021: the card was declined by the bank. Use another card or UPI.

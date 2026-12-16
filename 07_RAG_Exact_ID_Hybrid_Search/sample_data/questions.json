@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Has order #1766 been delivered?",
+    "answer": "order-1766",
+    "kind": "id"
+  },
+  {
+    "question": "Where is order #1767 right now?",
+    "answer": "order-1767",
+    "kind": "id"
+  },
+  {
+    "question": "Is order #1776 delayed?",
+    "answer": "order-1776",
+    "kind": "id"
+  },
+  {
+    "question": "Can I cancel order #1667?",
+    "answer": "order-1667",
+    "kind": "id"
+  },
+  {
+    "question": "When will order #1765 arrive?",
+    "answer": "order-1765",
+    "kind": "id"
+  },
+  {
+    "question": "Was a refund issued for order #1768?",
+    "answer": "order-1768",
+    "kind": "id"
+  },
+  {
+    "question": "My payment failed with ERR-4012, what happened?",
+    "answer": "err-4012",
+    "kind": "id"
+  },
+  {
+    "question": "What does ERR-4102 mean?",
+    "answer": "err-4102",
+    "kind": "id"
+  },
+  {
+    "question": "Where is my order #1799?",
+    "answer": "NOT FOUND",
+    "kind": "id"
+  },
+  {
+    "question": "How will I know when my parcel has left?",
+    "answer": "dispatch",
+    "kind": "open"
+  },
+  {
+    "question": "How long until the courier brings my package?",
+    "answer": "delivery-times",
+    "kind": "open"
+  },
+  {
+    "question": "Can I get my money back for a broken item?",
+    "answer": "refund-damaged",
+    "kind": "open"
+  },
+  {
+    "question": "Can I swap my shoes for a bigger size?",
+    "answer": "exchange",
+    "kind": "open"
+  },
+  {
+    "question": "Can I pay with Google Pay?",
+    "answer": "payment-options",
+    "kind": "open"
+  },
+  {
+    "question": "Can I pay the delivery person in cash?",
+    "answer": "cod",
+    "kind": "open"
+  }
+]
