@@ -1,0 +1,34 @@
+[
+  {
+    "question": "How do I get access to the shared finance drive?",
+    "right_chunk": "netstore-2"
+  },
+  {
+    "question": "How do I connect to the office network from home?",
+    "right_chunk": "vpn-2"
+  },
+  {
+    "question": "I'm locked out of my account, what do I do?",
+    "right_chunk": "unlock-2"
+  },
+  {
+    "question": "Can I get a second screen for my desk?",
+    "right_chunk": "periph-2"
+  },
+  {
+    "question": "Who approves admin rights on my laptop?",
+    "right_chunk": "admin-2"
+  },
+  {
+    "question": "How do I get work email on my phone?",
+    "right_chunk": "mobile-2"
+  },
+  {
+    "question": "The printer on my floor is stuck, how do I clear it?",
+    "right_chunk": "printing-2"
+  },
+  {
+    "question": "Where do I find my salary slip?",
+    "right_chunk": "payslip-1"
+  }
+]

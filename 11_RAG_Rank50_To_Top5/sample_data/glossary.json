@@ -1,0 +1,13 @@
+{
+  "shared drive": "network storage",
+  "finance drive": "network storage FIN READ",
+  "team drive": "network storage",
+  "from home": "remote access VPN client",
+  "locked out": "account unlock password reset",
+  "screen": "monitor",
+  "admin rights": "local administrator rights",
+  "email on my phone": "mobile device enrolment company portal",
+  "printer": "print queue",
+  "stuck": "print queue stops",
+  "salary slip": "payslip"
+}

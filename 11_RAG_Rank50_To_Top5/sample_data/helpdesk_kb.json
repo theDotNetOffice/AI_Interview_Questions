@@ -1,0 +1,545 @@
+{
+  "company": "Demo Corp",
+  "chunks": [
+    {
+      "id": "netstore-1",
+      "doc": "netstore",
+      "section": "Identity and access",
+      "title": "Requesting access to network storage",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Team folders live on the central file server. Each folder has an owner and a list of groups that may open it. Read-only and edit groups are kept separate."
+    },
+    {
+      "id": "netstore-2",
+      "doc": "netstore",
+      "section": "Identity and access",
+      "title": "Requesting access to network storage",
+      "heading": "Shared drives > Steps",
+      "archived": false,
+      "text": "Raise a request in the self-service portal under Identity and Access. Pick the group that matches the folder, for example FIN READ for read-only, and add a short reason for the request. Your manager approves it in the portal, and the folder appears on your laptop within one hour after approval. Sign out and sign in again if it is missing."
+    },
+    {
+      "id": "netstore-3",
+      "doc": "netstore",
+      "section": "Identity and access",
+      "title": "Requesting access to network storage",
+      "heading": "Removing it",
+      "archived": false,
+      "text": "When you move team, your old group access is removed automatically after 30 days."
+    },
+    {
+      "id": "vpn-1",
+      "doc": "vpn",
+      "section": "Identity and access",
+      "title": "Remote access with the VPN client",
+      "heading": "Overview",
+      "archived": false,
+      "text": "The VPN client connects your company laptop to internal systems and shared folders from outside the office."
+    },
+    {
+      "id": "vpn-2",
+      "doc": "vpn",
+      "section": "Identity and access",
+      "title": "Remote access with the VPN client",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Open the VPN client, choose the region closest to you, sign in with your company account and approve the prompt on your authenticator app."
+    },
+    {
+      "id": "vpn-3",
+      "doc": "vpn",
+      "section": "Identity and access",
+      "title": "Remote access with the VPN client",
+      "heading": "Problems",
+      "archived": false,
+      "text": "If the VPN client keeps disconnecting, restart the laptop and try the backup region. Shared drives can take a minute to appear."
+    },
+    {
+      "id": "unlock-1",
+      "doc": "unlock",
+      "section": "Identity and access",
+      "title": "Account unlock and self-service password reset",
+      "heading": "Overview",
+      "archived": false,
+      "text": "After five wrong passwords your account is locked for 15 minutes, and you lose access to mail and shared folders."
+    },
+    {
+      "id": "unlock-2",
+      "doc": "unlock",
+      "section": "Identity and access",
+      "title": "Account unlock and self-service password reset",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Open the self-service password page on your phone, verify with your authenticator app, and choose a new password. The account unlocks at once."
+    },
+    {
+      "id": "unlock-3",
+      "doc": "unlock",
+      "section": "Identity and access",
+      "title": "Account unlock and self-service password reset",
+      "heading": "Rules",
+      "archived": false,
+      "text": "A new password needs 14 characters and can't match your last five passwords."
+    },
+    {
+      "id": "admin-1",
+      "doc": "admin",
+      "section": "Identity and access",
+      "title": "Local administrator rights on company laptops",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Most employees do not have local administrator access on their laptop."
+    },
+    {
+      "id": "admin-2",
+      "doc": "admin",
+      "section": "Identity and access",
+      "title": "Local administrator rights on company laptops",
+      "heading": "Approval",
+      "archived": false,
+      "text": "Temporary local administrator rights are approved by your manager and the security team, and expire after 8 hours."
+    },
+    {
+      "id": "badge-1",
+      "doc": "badge",
+      "section": "Identity and access",
+      "title": "Building access cards",
+      "heading": "New card",
+      "archived": false,
+      "text": "Facilities prints a new access card at reception. Bring photo ID."
+    },
+    {
+      "id": "badge-2",
+      "doc": "badge",
+      "section": "Identity and access",
+      "title": "Building access cards",
+      "heading": "Lost card",
+      "archived": false,
+      "text": "Report a lost access card in the portal so the old card is blocked."
+    },
+    {
+      "id": "guestwifi-1",
+      "doc": "guestwifi",
+      "section": "Identity and access",
+      "title": "Guest Wi-Fi access for visitors",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Reception gives visitors a one-day Wi-Fi access code."
+    },
+    {
+      "id": "guestwifi-2",
+      "doc": "guestwifi",
+      "section": "Identity and access",
+      "title": "Guest Wi-Fi access for visitors",
+      "heading": "Rules",
+      "archived": false,
+      "text": "Guest Wi-Fi access does not reach shared internal systems."
+    },
+    {
+      "id": "harddrive-1",
+      "doc": "harddrive",
+      "section": "Hardware",
+      "title": "Requesting a new hard drive for your laptop",
+      "heading": "When",
+      "archived": false,
+      "text": "Request a new hard drive when your laptop drive is full or failing. Back up first."
+    },
+    {
+      "id": "harddrive-2",
+      "doc": "harddrive",
+      "section": "Hardware",
+      "title": "Requesting a new hard drive for your laptop",
+      "heading": "Steps",
+      "archived": false,
+      "text": "To get a new hard drive, raise a hardware request. The service desk swaps the drive, and you get access to your shared and personal files on the new drive the same day."
+    },
+    {
+      "id": "harddrive-3",
+      "doc": "harddrive",
+      "section": "Hardware",
+      "title": "Requesting a new hard drive for your laptop",
+      "heading": "Old drive",
+      "archived": false,
+      "text": "The old drive is wiped and destroyed. You can't keep it."
+    },
+    {
+      "id": "periph-1",
+      "doc": "periph",
+      "section": "Hardware",
+      "title": "Requesting peripherals: monitors, keyboards and docks",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Each desk can have up to two monitors, a keyboard, a mouse and a dock. Shared hot desks have one monitor."
+    },
+    {
+      "id": "periph-2",
+      "doc": "periph",
+      "section": "Hardware",
+      "title": "Requesting peripherals: monitors, keyboards and docks",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Order a monitor or a dock in the hardware catalogue. It's delivered to your desk within five working days."
+    },
+    {
+      "id": "periph-3",
+      "doc": "periph",
+      "section": "Hardware",
+      "title": "Requesting peripherals: monitors, keyboards and docks",
+      "heading": "Returns",
+      "archived": false,
+      "text": "Return broken peripherals and external drives to the service desk on floor 2."
+    },
+    {
+      "id": "usb-1",
+      "doc": "usb",
+      "section": "Hardware",
+      "title": "Using USB drives safely",
+      "heading": "Rules",
+      "archived": false,
+      "text": "Only encrypted company USB drives work on company laptops. Shared USB drives are blocked."
+    },
+    {
+      "id": "usb-2",
+      "doc": "usb",
+      "section": "Hardware",
+      "title": "Using USB drives safely",
+      "heading": "Finance data",
+      "archived": false,
+      "text": "Never copy finance or payroll data to a USB drive."
+    },
+    {
+      "id": "encrypt-1",
+      "doc": "encrypt",
+      "section": "Hardware",
+      "title": "Drive encryption on company laptops",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Every laptop drive is encrypted. The recovery key is stored by the service desk."
+    },
+    {
+      "id": "encrypt-2",
+      "doc": "encrypt",
+      "section": "Hardware",
+      "title": "Drive encryption on company laptops",
+      "heading": "Recovery",
+      "archived": false,
+      "text": "If the laptop asks for the drive recovery key, call the service desk to get access."
+    },
+    {
+      "id": "printing-1",
+      "doc": "printing",
+      "section": "Hardware",
+      "title": "Printing and print queues",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Each floor has a shared printer. Print jobs wait in the print queue until you tap your card."
+    },
+    {
+      "id": "printing-2",
+      "doc": "printing",
+      "section": "Hardware",
+      "title": "Printing and print queues",
+      "heading": "Clearing",
+      "archived": false,
+      "text": "If the print queue stops, open the print queue on your laptop, cancel all jobs, and send the document again. Then restart the printer from its panel."
+    },
+    {
+      "id": "printing-3",
+      "doc": "printing",
+      "section": "Hardware",
+      "title": "Printing and print queues",
+      "heading": "Toner",
+      "archived": false,
+      "text": "Facilities replaces toner in shared printers. Report it in the portal."
+    },
+    {
+      "id": "calendar-1",
+      "doc": "calendar",
+      "section": "Collaboration",
+      "title": "Shared calendars and room booking",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Teams use shared calendars for holidays and on-call rotas. The finance team shares its month-end calendar with all managers."
+    },
+    {
+      "id": "calendar-2",
+      "doc": "calendar",
+      "section": "Collaboration",
+      "title": "Shared calendars and room booking",
+      "heading": "Get access",
+      "archived": false,
+      "text": "To get access to a shared calendar, ask its owner to share it with you."
+    },
+    {
+      "id": "calendar-3",
+      "doc": "calendar",
+      "section": "Collaboration",
+      "title": "Shared calendars and room booking",
+      "heading": "Rooms",
+      "archived": false,
+      "text": "Book meeting rooms from your calendar. Shared rooms release after 10 minutes if nobody checks in."
+    },
+    {
+      "id": "mailbox-1",
+      "doc": "mailbox",
+      "section": "Collaboration",
+      "title": "Shared mailboxes",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Shared mailboxes, like finance at the company, are read by a whole team."
+    },
+    {
+      "id": "mailbox-2",
+      "doc": "mailbox",
+      "section": "Collaboration",
+      "title": "Shared mailboxes",
+      "heading": "Get access",
+      "archived": false,
+      "text": "The mailbox owner can give you access to a shared mailbox in the portal."
+    },
+    {
+      "id": "mobile-1",
+      "doc": "mobile",
+      "section": "Collaboration",
+      "title": "Mobile device enrolment",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Company mail and chat on a personal phone need the device to be enrolled."
+    },
+    {
+      "id": "mobile-2",
+      "doc": "mobile",
+      "section": "Collaboration",
+      "title": "Mobile device enrolment",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Install the company portal app, sign in with your company account and accept the enrolment. Mail and chat apps then appear on the device."
+    },
+    {
+      "id": "mobile-3",
+      "doc": "mobile",
+      "section": "Collaboration",
+      "title": "Mobile device enrolment",
+      "heading": "Leaving",
+      "archived": false,
+      "text": "When you leave, company apps, data and access are removed from the device."
+    },
+    {
+      "id": "cloud-1",
+      "doc": "cloud",
+      "section": "Collaboration",
+      "title": "Your personal cloud drive",
+      "heading": "Overview",
+      "archived": false,
+      "text": "Every employee has a personal cloud drive for their own files."
+    },
+    {
+      "id": "cloud-2",
+      "doc": "cloud",
+      "section": "Collaboration",
+      "title": "Your personal cloud drive",
+      "heading": "Sharing",
+      "archived": false,
+      "text": "You can share a file from your personal drive with a colleague. Don't use it for team or finance records: team files belong on shared team storage."
+    },
+    {
+      "id": "cloud-3",
+      "doc": "cloud",
+      "section": "Collaboration",
+      "title": "Your personal cloud drive",
+      "heading": "Sync",
+      "archived": false,
+      "text": "The drive syncs to your laptop. Files you don't open stay online only."
+    },
+    {
+      "id": "expense-1",
+      "doc": "expense",
+      "section": "Finance and HR",
+      "title": "Finance team expense policy",
+      "heading": "Overview",
+      "archived": false,
+      "text": "The finance team approves expenses within the limits of this policy."
+    },
+    {
+      "id": "expense-2",
+      "doc": "expense",
+      "section": "Finance and HR",
+      "title": "Finance team expense policy",
+      "heading": "Limits",
+      "archived": false,
+      "text": "Hotel up to the city limit, economy flights under six hours, meals up to the daily limit. Finance sets the limits each year."
+    },
+    {
+      "id": "expense-3",
+      "doc": "expense",
+      "section": "Finance and HR",
+      "title": "Finance team expense policy",
+      "heading": "Receipts",
+      "archived": false,
+      "text": "Upload receipts to the expense tool within 30 days. Finance checks them every month."
+    },
+    {
+      "id": "invoices-1",
+      "doc": "invoices",
+      "section": "Finance and HR",
+      "title": "Submitting supplier invoices to finance",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Send supplier invoices to the finance mailbox with the purchase order number."
+    },
+    {
+      "id": "invoices-2",
+      "doc": "invoices",
+      "section": "Finance and HR",
+      "title": "Submitting supplier invoices to finance",
+      "heading": "Shared folder",
+      "archived": false,
+      "text": "Paid invoices are kept in a shared archive that only finance staff can open."
+    },
+    {
+      "id": "payslip-1",
+      "doc": "payslip",
+      "section": "Finance and HR",
+      "title": "Payslips and tax forms",
+      "heading": "Where",
+      "archived": false,
+      "text": "Your monthly payslip is in the HR portal under Pay. Tax forms appear there each April."
+    },
+    {
+      "id": "payslip-2",
+      "doc": "payslip",
+      "section": "Finance and HR",
+      "title": "Payslips and tax forms",
+      "heading": "Questions",
+      "archived": false,
+      "text": "Questions about pay go to the payroll team through the HR portal, not to finance."
+    },
+    {
+      "id": "leave-1",
+      "doc": "leave",
+      "section": "Finance and HR",
+      "title": "Leave requests",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Request leave in the HR portal. Your manager approves it, and finance sees it for payroll."
+    },
+    {
+      "id": "leave-2",
+      "doc": "leave",
+      "section": "Finance and HR",
+      "title": "Leave requests",
+      "heading": "Shared calendar",
+      "archived": false,
+      "text": "Approved leave appears on your team's shared calendar."
+    },
+    {
+      "id": "software-1",
+      "doc": "software",
+      "section": "Hardware",
+      "title": "Software installation requests",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Request software from the software catalogue. Licensed software needs manager approval, and finance software needs finance approval too."
+    },
+    {
+      "id": "software-2",
+      "doc": "software",
+      "section": "Hardware",
+      "title": "Software installation requests",
+      "heading": "Not listed",
+      "archived": false,
+      "text": "If the software isn't listed, the security team reviews it before anyone gets access."
+    },
+    {
+      "id": "phish-1",
+      "doc": "phish",
+      "section": "Collaboration",
+      "title": "Reporting suspicious email",
+      "heading": "Steps",
+      "archived": false,
+      "text": "Use the report button in your mail app, or in a shared mailbox, to report a suspicious email."
+    },
+    {
+      "id": "phish-2",
+      "doc": "phish",
+      "section": "Collaboration",
+      "title": "Reporting suspicious email",
+      "heading": "Clicked",
+      "archived": false,
+      "text": "If you clicked a link, tell the service desk at once and change your password so nobody keeps access."
+    },
+    {
+      "id": "harddrive_2021-1",
+      "doc": "harddrive_2021",
+      "section": "Hardware",
+      "title": "Requesting a new hard drive (2021, archived)",
+      "heading": "Steps",
+      "archived": true,
+      "text": "Hard drive requests go to the hardware team by email. Shared drives are not covered."
+    },
+    {
+      "id": "harddrive_2021-2",
+      "doc": "harddrive_2021",
+      "section": "Hardware",
+      "title": "Requesting a new hard drive (2021, archived)",
+      "heading": "Drive types",
+      "archived": true,
+      "text": "Laptops use a 256 GB drive. Bigger drives need finance approval."
+    },
+    {
+      "id": "calendar_2020-1",
+      "doc": "calendar_2020",
+      "section": "Collaboration",
+      "title": "Shared calendars (2020, archived)",
+      "heading": "Access",
+      "archived": true,
+      "text": "Shared calendars are managed by each team assistant."
+    },
+    {
+      "id": "expense_2022-1",
+      "doc": "expense_2022",
+      "section": "Finance and HR",
+      "title": "Expense policy (2022, archived)",
+      "heading": "Limits",
+      "archived": true,
+      "text": "Finance approves shared taxi costs and team meals."
+    },
+    {
+      "id": "expense_2022-2",
+      "doc": "expense_2022",
+      "section": "Finance and HR",
+      "title": "Expense policy (2022, archived)",
+      "heading": "Access",
+      "archived": true,
+      "text": "Finance staff have access to all expense reports."
+    },
+    {
+      "id": "vpn_2019-1",
+      "doc": "vpn_2019",
+      "section": "Identity and access",
+      "title": "Remote access (2019, archived)",
+      "heading": "Steps",
+      "archived": true,
+      "text": "Remote access uses the old dial-in client. Ask the network team for access."
+    },
+    {
+      "id": "usb_2020-1",
+      "doc": "usb_2020",
+      "section": "Hardware",
+      "title": "USB drives (2020, archived)",
+      "heading": "Rules",
+      "archived": true,
+      "text": "USB drives are allowed for finance staff with manager approval."
+    },
+    {
+      "id": "netshare_2018-1",
+      "doc": "netshare_2018",
+      "section": "Identity and access",
+      "title": "Mapped drives (2018, archived)",
+      "heading": "Steps",
+      "archived": true,
+      "text": "Map the shared drive letter from the login script. Ask the network team for access."
+    }
+  ]
+}

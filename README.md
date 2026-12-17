@@ -17,6 +17,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 8 | Why Vector Search Struggles With Financial PDFs \| Choosing the Right Search for RAG | [08_RAG_Financial_PDF_Search](08_RAG_Financial_PDF_Search) |
 | 9 | Why RAG Gets Confused by Conflicting Documents \| Handling Contradicting Clauses | [09_RAG_Conflicting_Clauses](09_RAG_Conflicting_Clauses) |
 | 10 | Why More Chunks Make RAG Answers Worse \| Reranking and Context Compression | [10_RAG_Rerank_Context_Compression](10_RAG_Rerank_Context_Compression) |
+| 11 | Why the Right Document Ranks 50th in RAG \| Getting It Into the Top 5 | [11_RAG_Rank50_To_Top5](11_RAG_Rank50_To_Top5) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 
