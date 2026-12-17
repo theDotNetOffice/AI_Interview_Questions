@@ -1,0 +1,18 @@
+Demo Bank Ltd - Standalone financial results for the quarter and half year ended 30 September 2024
+(₹ in crore)
+Particulars  Quarter ended  Quarter ended  Quarter ended  Half year ended  Half year ended
+  30.09.2024  30.06.2024  30.09.2023  30.09.2024  30.09.2023
+Interest earned  74,020  72,580  68,140  146,600  133,910
+Interest expended  43,906  42,743  40,755  86,649  79,802
+Net interest income (A-B)  30,114  29,837  27,385  59,951  54,108
+Other income  11,480  10,668  10,708  22,148  20,416
+Operating expenses  16,891  16,621  15,399  33,512  30,612
+Operating profit  24,703  23,884  22,694  48,587  43,912
+Provisions and contingencies  2,700  2,602  2,904  5,302  5,763
+Exceptional items  380  -  380  -
+Profit before tax  22,003  21,662  19,790  43,665  38,149
+Tax expense  5,182  5,124  4,692  10,306  9,030
+Net profit  16,821  16,538  15,098  33,359  29,119
+Notes: Net interest income grew 10% year on year, helped by loan growth in retail and SME.
+Other income rose on higher fee income and treasury gains. The exceptional item in Q1 FY25
+is a one-time gain on the sale of an investment.

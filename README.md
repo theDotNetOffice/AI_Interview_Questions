@@ -18,6 +18,7 @@ Open the episode's Python file in VS Code or PyCharm and press **Run**: no setup
 | 9 | Why RAG Gets Confused by Conflicting Documents \| Handling Contradicting Clauses | [09_RAG_Conflicting_Clauses](09_RAG_Conflicting_Clauses) |
 | 10 | Why More Chunks Make RAG Answers Worse \| Reranking and Context Compression | [10_RAG_Rerank_Context_Compression](10_RAG_Rerank_Context_Compression) |
 | 11 | Why the Right Document Ranks 50th in RAG \| Getting It Into the Top 5 | [11_RAG_Rank50_To_Top5](11_RAG_Rank50_To_Top5) |
+| 12 | Why RAG Finds the Right Document but Gives the Wrong Number \| Reliable Answers From Tables | [12_RAG_Tables_Right_Doc_Wrong_Number](12_RAG_Tables_Right_Doc_Wrong_Number) |
 
 YouTube: https://www.youtube.com/@TheDotNetOffice · Website: https://www.dotnetoffice.com/
 

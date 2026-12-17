@@ -1,0 +1,38 @@
+[
+  {
+    "q": "What was the net interest income in Q2 FY25?",
+    "expected": "30,114"
+  },
+  {
+    "q": "What was net profit in Q1 FY25?",
+    "expected": "16,538"
+  },
+  {
+    "q": "What were operating expenses in Q2 FY24?",
+    "expected": "15,399"
+  },
+  {
+    "q": "What was other income in H1 FY25?",
+    "expected": "22,148"
+  },
+  {
+    "q": "What was the NII in H1 FY24?",
+    "expected": "54,108"
+  },
+  {
+    "q": "What were provisions and contingencies in Q1 FY25?",
+    "expected": "2,602"
+  },
+  {
+    "q": "What was interest earned in Q2 FY24?",
+    "expected": "68,140"
+  },
+  {
+    "q": "What was net profit last quarter?",
+    "expected": "16,821"
+  },
+  {
+    "q": "What were exceptional items in H1 FY25?",
+    "expected": "NEEDS REVIEW"
+  }
+]
